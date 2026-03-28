@@ -1,0 +1,121 @@
+## Objetivo:
+> Generar un código HVL para la FPGA Nano Tang 9k que codifique un número binario de 4 bits para que un 7 segmentos pueda mostrar en formato hexadecimal estos números.
+
+## Diagrama de bloques:
+<img src="https://github.com/GabrielChavarria/proyecto1-dise-o-logico/blob/2be405659124470d08aeed41ba5f932c14d7e176/imagenes/DiagramaBloqueMod5_2_7SEG%20(2).png" width="700">
+
+## Tabla 1. Tabla de verdad para codificador Binario a 7segmentos en hexadecimal "CátodoComún"
+
+| Hex | Ain | Bin | Cin | Din | A0 | B0 | C0 | D0 | E0 | F0 | G0 | Visualización |
+|-----|-----|-----|-----|-----|----|----|----|----|----|----|----|---------------|
+| 0   | 0   | 0   | 0   | 0   | 1  | 1  | 1  | 1  | 1  | 1  | 0  | 0             |
+| 1   | 0   | 0   | 0   | 1   | 0  | 1  | 1  | 0  | 0  | 0  | 0  | 1             |
+| 2   | 0   | 0   | 1   | 0   | 1  | 1  | 0  | 1  | 1  | 0  | 1  | 2             |
+| 3   | 0   | 0   | 1   | 1   | 1  | 1  | 1  | 1  | 0  | 0  | 1  | 3             |
+| 4   | 0   | 1   | 0   | 0   | 0  | 1  | 1  | 0  | 0  | 1  | 1  | 4             |
+| 5   | 0   | 1   | 0   | 1   | 1  | 0  | 1  | 1  | 0  | 1  | 1  | 5             |
+| 6   | 0   | 1   | 1   | 0   | 1  | 0  | 1  | 1  | 1  | 1  | 1  | 6             |
+| 7   | 0   | 1   | 1   | 1   | 1  | 1  | 1  | 0  | 0  | 0  | 0  | 7             |
+| 8   | 1   | 0   | 0   | 0   | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 8             |
+| 9   | 1   | 0   | 0   | 1   | 1  | 1  | 1  | 0  | 0  | 1  | 1  | 9             |
+| A   | 1   | 0   | 1   | 0   | 1  | 1  | 1  | 0  | 1  | 1  | 1  | A             |
+| B   | 1   | 0   | 1   | 1   | 0  | 0  | 1  | 1  | 1  | 1  | 1  | b             |
+| C   | 1   | 1   | 0   | 0   | 1  | 0  | 0  | 1  | 1  | 1  | 0  | C             |
+| D   | 1   | 1   | 0   | 1   | 0  | 1  | 1  | 1  | 1  | 0  | 1  | d             |
+| E   | 1   | 1   | 1   | 0   | 1  | 0  | 0  | 1  | 1  | 1  | 1  | E             |
+| F   | 1   | 1   | 1   | 1   | 1  | 0  | 0  | 0  | 1  | 1  | 1  | F             |
+
+
+## Tabla de Mintérmino de cada segmento:
+<img src="https://github.com/GabrielChavarria/proyecto1-dise-o-logico/blob/389b985b783b0c0cda906c391f93c720e68e03e6/imagenes/TablaMinterm7SEG.png" width="710">
+
+## Simplificación – Mapas de Karnaugh:
+> ### SEGMENTO A0
+| Mapa K Segmento            | A0 |    |    |    |
+|----------------------------|----|----|----|----|
+|                            |    |    |    |    |
+|          CinDin/<br>AinBin | 00 | 01 | 11 | 10 |
+| 00                         | 1  | 0  | 1  | 1  |
+| 01                         | 0  | 1  | 1  | 1  |
+| 11                         | 1  | 0  | 1  | 1  |
+| 10                         | 1  | 1  | 0  | 1  |
+
+> **A0 = CinAin'+ CinBin + ADin'+ Din(BinAin)'+(BinDin)'+ Ain(BinCin)'**
+
+> ### SEGMENTO B0
+| Mapa K Segmento            | B0 |    |    |    |
+|----------------------------|----|----|----|----|
+|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
+| 00                         | 1  | 1  | 1  | 1  |
+| 01                         | 1  | 0  | 1  | 0  |
+| 11                         | 0  | 1  | 0  | 0  |
+| 10                         | 1  | 1  | 0  | 1  |
+
+> **B0 = Ain'Bin'+Bin'Cin'+Bin'Din'+Ain'Cin'Din'+Ain'CinDin+AinCin'Din**
+
+> ### SEGMENTO C0
+| Mapa K Segmento            | C0 |    |    |    |
+|----------------------------|----|----|----|----|
+|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
+| 00                         | 1  | 1  | 1  | 0  |
+| 01                         | 1  | 1  | 1  | 1  |
+| 11                         | 0  | 1  | 0  | 0  |
+| 10                         | 1  | 1  | 1  | 1  |
+
+> **C0 = AinBin'+Bin'Cin'+Bin'Din+Ain'Cin+Cin'Din**
+
+> ### SEGMENTO D0
+| Mapa K Segmento            | D0 |    |    |    |
+|----------------------------|----|----|----|----|
+|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
+| 00                         | 1  | 0  | 1  | 1  |
+| 01                         | 0  | 1  | 0  | 1  |
+| 11                         | 1  | 1  | 0  | 1  |
+| 10                         | 1  | 0  | 1  | 0  |
+
+> **D0 = AinCin'Din' + Bin'Cin'Din'+ BinCin'Din + Ain'Bin'Cin + BinCinDin' + Bin'CinDin**
+
+> ### SEGMENTO E0
+| Mapa K Segmento            | E0 |    |    |    |
+|----------------------------|----|----|----|----|
+|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
+| 00                         | 1  | 0  | 0  | 1  |
+| 01                         | 0  | 0  | 0  | 1  |
+| 11                         | 1  | 1  | 1  | 1  |
+| 10                         | 1  | 0  | 1  | 1  |
+
+> **E0 = CinDin' + CinAin + AinBin + DinBin'**
+
+> ### SEGMENTO F0
+| Mapa K Segmento            | F0 |    |    |    |
+|----------------------------|----|----|----|----|
+|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
+| 00                         | 1  | 0  | 0  | 0  |
+| 01                         | 1  | 1  | 0  | 1  |
+| 11                         | 1  | 0  | 1  | 1  |
+| 10                         | 1  | 1  | 1  | 1  |
+
+> **F0 = Cin'Din' + AinBin' + AinCin + Ain'BinCin' + Ain'BinDin'**
+
+> ### SEGMENTO G0
+| Mapa K Segmento            | G0 |    |    |    |
+|----------------------------|----|----|----|----|
+|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
+| 00                         | 0  | 0  | 1  | 1  |
+| 01                         | 1  | 1  | 0  | 1  |
+| 11                         | 0  | 1  | 1  | 1  |
+| 10                         | 1  | 1  | 1  | 1  |
+
+> **G0 = AinBin' + CinDin' + AinDin + Ain'BinCin' + Ain'Bin'Cin**
+
+## Simplificación – Propiedades del álgebra Booleana:
+## Circuito lógico del codificador binario a 7 segmentos:
+## Programación VHVL del codificador:
+## Generación y pruebas Testbench:
+## Encapsulamiento:
+
+
+> Uso del ejemplo SevenSeg del repositorio: https://github.com/FZumb4do/open_source_fpga_environment/.git
+
+
+
