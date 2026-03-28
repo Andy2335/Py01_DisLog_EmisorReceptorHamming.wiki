@@ -109,6 +109,7 @@
 > **G0 = AinBin' + CinDin' + AinDin + Ain'BinCin' + Ain'Bin'Cin**
 
 ## Simplificación – Propiedades del álgebra Booleana:
+
 ## Circuito lógico del codificador binario a 7 segmentos:
 ## Programación VHVL del codificador:
 ## Generación y pruebas Testbench:
