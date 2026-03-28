@@ -40,7 +40,7 @@
 | 11                         | 1  | 0  | 1  | 1  |
 | 10                         | 1  | 1  | 0  | 1  |
 
-> **A0 = CinAin'+ CinBin + ADin'+ Din(BinAin)'+(BinDin)'+ Ain(BinCin)'**
+> **A0 = CinAin'+ CinBin + AinDin'+ DinBin'Ain'+Bin'Din'+ AinBin'Cin'**
 
 > ### SEGMENTO B0
 | Mapa K Segmento            | B0 |    |    |    |
