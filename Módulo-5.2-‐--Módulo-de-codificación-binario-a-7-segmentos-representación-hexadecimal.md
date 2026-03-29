@@ -40,7 +40,7 @@
 | 11                         | 1  | 0  | 1  | 1  |
 | 10                         | 1  | 1  | 0  | 1  |
 
-> **A0 = CinAin'+ CinBin + AinDin'+ DinBin'Ain'+Bin'Din'+ AinBin'Cin'**
+> **A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'**
 
 > ### SEGMENTO B0
 | Mapa K Segmento            | B0 |    |    |    |
@@ -109,6 +109,13 @@
 > **G0 = AinBin' + CinDin' + AinDin + Ain'BinCin' + Ain'Bin'Cin**
 
 ## Simplificación – Propiedades del álgebra Booleana:
+> **Sistema de Expresiones del circuito**
+>>A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'
+>>B0
+>>B0
+>>B0
+>>B0
+>>B0
 
 ## Circuito lógico del codificador binario a 7 segmentos:
 ## Programación VHVL del codificador:
