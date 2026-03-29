@@ -120,7 +120,8 @@
 | 11                         | 1  | 1  | 0  | 1  |
 | 10                         | 1  | 0  | 1  | 0  |
 
-> **D0 = AinCin'Din' + Bin'Cin'Din'+ BinCin'Din + Ain'Bin'Cin + BinCinDin' + Bin'CinDin**
+> **D0 = AinCin' + BinCinDin' + BinDinCin' + CinDinBin' + Ain'Bin'Din'**
+
 
 > ### SEGMENTO E0
 | Mapa K Segmento            | E0 |    |    |    |
