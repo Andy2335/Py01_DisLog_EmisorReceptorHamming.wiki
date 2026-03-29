@@ -154,35 +154,63 @@
 
 >>> E0 = Din'(Bin'+Cin) + Ain(Cin + Bin) 
 
-????????????????????????????????????????????????????????????????????????
+
 
 > ### SEGMENTO F0
-| Mapa K Segmento            | F0 |    |    |    |
-|----------------------------|----|----|----|----|
-|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
-| 00                         | 1  | 0  | 0  | 0  |
-| 01                         | 1  | 1  | 0  | 1  |
-| 11                         | 1  | 0  | 1  | 1  |
-| 10                         | 1  | 1  | 1  | 1  |
+| Mapa K Segmento            |    E0    |         |        |         |
+|----------------------------|----------|---------|--------|---------|
+|                            |          |         |        |         |
+|          AinBin\CinDin     | Cin'Din' | CinDin' | CinDin | CinDin' |
+| Ain'Bin                    |    1     |    0    |    0   |    0    |
+| AinBin'                    |    1     |    1    |    0   |    1    |
+| AinBin                     |    1     |    0    |    1   |    1    |
+| AinBin'                    |    1     |    1    |    1   |    1    |
 
-> **F0 = Cin'Din' + AinBin' + AinCin + Ain'BinCin' + Ain'BinDin'**
+> **F0 = AinCin + AinBin' + BinDin' + Cin'Din' + Ain'BinCin'**
+
+>>**Simplificacion - Segmento F0**
+
+>>> Agrupar por Ain y Din'
+
+>>>Solución
+
+>>> F0 = Ain(Cin + Bin') + Din'(Bin + Cin') + Ain'BinCin' 
+
+
+
 
 > ### SEGMENTO G0
-| Mapa K Segmento            | G0 |    |    |    |
-|----------------------------|----|----|----|----|
-|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
-| 00                         | 0  | 0  | 1  | 1  |
-| 01                         | 1  | 1  | 0  | 1  |
-| 11                         | 0  | 1  | 1  | 1  |
-| 10                         | 1  | 1  | 1  | 1  |
+| Mapa K Segmento            |    G0    |         |        |         |
+|----------------------------|----------|---------|--------|---------|
+|                            |          |         |        |         |
+|          AinBin\CinDin     | Cin'Din' | CinDin' | CinDin | CinDin' |
+| Ain'Bin                    |    0     |    0    |    1   |    1    |
+| AinBin'                    |    1     |    1    |    0   |    1    |
+| AinBin                     |    0     |    1    |    1   |    1    |
+| AinBin'                    |    1     |    1    |    1   |    1    |
 
-> **G0 = AinBin' + CinDin' + AinDin + Ain'BinCin' + Ain'Bin'Cin**
+> **G0 = AinDin + AinBin' + CinBin' + CinDin' + Ain'BinCin'**
 
+>>**Simplificacion - Segmento G0**
 
+>>> Agrupar por Ain y Cin
+
+>>>Solución
+
+>>> G0 = Ain(Din + Bin') + Cin(Bin' + Din') + Ain'BinCin'
 
 ## Circuito lógico del codificador binario a 7 segmentos:
+
+
+
 ## Programación VHVL del codificador:
+
+
+
 ## Generación y pruebas Testbench:
+
+
+
 ## Encapsulamiento:
 
 
