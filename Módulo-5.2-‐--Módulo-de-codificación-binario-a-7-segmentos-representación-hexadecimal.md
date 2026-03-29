@@ -74,6 +74,21 @@
 
 > **B0 = Ain'Bin'+Bin'Din'+AinDinCin'+Ain'CinDin+Ain'Cin'Din'**
 
+>>**Simplificacion - Segmento B0**
+
+>>>B0 = Ain'Bin'+Bin'Din'+AinDinCin'+Ain'CinDin+Ain'Cin'Din'
+
+>> Agrupar por A' y por B':
+
+>>>B0 = Bin'(Ain'+Din') + Ain'(CinDin + Cin'Din') + AinDinCin'
+
+>>>Obs: Compuerta XNOR: (CinDin + Cin'Din')
+
+>>Solución
+>>>B0 = B'(A' + D') + A'(C ⊙ D) + A D C'
+
+
+
 > ### SEGMENTO C0
 | Mapa K Segmento            | C0 |    |    |    |
 |----------------------------|----|----|----|----|
