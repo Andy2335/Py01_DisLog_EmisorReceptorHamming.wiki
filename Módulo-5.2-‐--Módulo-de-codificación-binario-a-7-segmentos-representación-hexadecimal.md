@@ -155,27 +155,6 @@
 
 > **G0 = AinBin' + CinDin' + AinDin + Ain'BinCin' + Ain'Bin'Cin**
 
-## Simplificación – Propiedades del álgebra Booleana:
-
-
-
->**Simplificacion - Segmento B0**
->>B0 = Ain'Bin'+Bin'Din'+AinDinCin'+Ain'CinDin+Ain'Cin'Din'
-
-
-
-
-
-
->>C0 = AinBin'+Bin'Cin'+Bin'Din+Ain'Cin+Cin'Din
-
->>D0 = AinCin'Din' + Bin'Cin'Din'+ BinCin'Din + Ain'Bin'Cin + BinCinDin' + Bin'CinDin
-
->>E0 = CinDin' + CinAin + AinBin + DinBin'
-
->>F0 = Cin'Din' + AinBin' + AinCin + Ain'BinCin' + Ain'BinDin'
-
->>G0 = AinBin' + CinDin' + AinDin + Ain'BinCin' + Ain'Bin'Cin
 
 
 ## Circuito lógico del codificador binario a 7 segmentos:
