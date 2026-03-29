@@ -2,7 +2,7 @@
 > Generar un código HVL para la FPGA Nano Tang 9k que decodifique un número binario de 4 bits para que un 7 segmentos pueda mostrar en formato hexadecimal estos números.
 
 ## Diagrama de bloques:
-<img src="https://github.com/GabrielChavarria/proyecto1-dise-o-logico/blob/2be405659124470d08aeed41ba5f932c14d7e176/imagenes/DiagramaBloqueMod5_2_7SEG%20(2).png" width="700">
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/3f09c9437f60cf27230f14e99106646b4322bcb1/doc/imagenes/DiagramaBloqueMod5_2_7SEG.png" width="700">
 
 ## Tabla 1. Tabla de verdad para codificador Binario a 7segmentos en hexadecimal "CátodoComún"
 
