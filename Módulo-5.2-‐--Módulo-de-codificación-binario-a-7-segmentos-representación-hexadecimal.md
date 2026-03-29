@@ -31,14 +31,14 @@
 
 ## Simplificación – Mapas de Karnaugh:
 > ### SEGMENTO A0
-| Mapa K Segmento            | A0 |    |    |    |
-|----------------------------|----|----|----|----|
-|                            |    |    |    |    |
-|          CinDin/<br>AinBin | 00 | 01 | 11 | 10 |
-| 00                         | 1  | 0  | 1  | 1  |
-| 01                         | 0  | 1  | 1  | 1  |
-| 11                         | 1  | 0  | 1  | 1  |
-| 10                         | 1  | 1  | 0  | 1  |
+| Mapa K Segmento            |    A0    |         |        |         |
+|----------------------------|----------|---------|--------|---------|
+|                            |          |         |        |         |
+|          CinDin/<br>AinBin | Cin'Din' | CinDin' | CinDin | CinDin' |
+| Ain'Bin                    |    1     |    0    |    1   |    1    |
+| AinBin'                    |    0     |    1    |    1   |    1    |
+| AinBin                     |    1     |    0    |    1   |    1    |
+| AinBin'                    |    1     |    1    |    0   |    1    |
 
 > **A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'**
 
