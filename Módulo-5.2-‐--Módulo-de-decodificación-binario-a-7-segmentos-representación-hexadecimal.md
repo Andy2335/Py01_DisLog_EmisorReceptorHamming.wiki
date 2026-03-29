@@ -216,7 +216,5 @@
 ## Encapsulamiento:
 
 
-> Uso del ejemplo SevenSeg del repositorio: https://github.com/FZumb4do/open_source_fpga_environment/.git
-
 
 
