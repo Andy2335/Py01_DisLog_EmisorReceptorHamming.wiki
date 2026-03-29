@@ -64,13 +64,14 @@
 
 
 > ### SEGMENTO B0
-| Mapa K Segmento            | B0 |    |    |    |
-|----------------------------|----|----|----|----|
-|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
-| 00                         | 1  | 1  | 1  | 1  |
-| 01                         | 1  | 0  | 1  | 0  |
-| 11                         | 0  | 1  | 0  | 0  |
-| 10                         | 1  | 1  | 0  | 1  |
+| Mapa K Segmento            |    B0    |         |        |         |
+|----------------------------|----------|---------|--------|---------|
+|                            |          |         |        |         |
+|          AinBin\CinDin     | Cin'Din' | CinDin' | CinDin | CinDin' |
+| Ain'Bin                    |    1     |    1    |    1   |    1    |
+| AinBin'                    |    1     |    0    |    1   |    0    |
+| AinBin                     |    0     |    1    |    0   |    0    |
+| AinBin'                    |    1     |    1    |    0   |    1    |
 
 > **B0 = Ain'Bin'+Bin'Din'+AinDinCin'+Ain'CinDin+Ain'Cin'Din'**
 
@@ -90,15 +91,25 @@
 
 
 > ### SEGMENTO C0
-| Mapa K Segmento            | C0 |    |    |    |
-|----------------------------|----|----|----|----|
-|           CinDin<br>AinBin | 00 | 01 | 11 | 10 |
-| 00                         | 1  | 1  | 1  | 0  |
-| 01                         | 1  | 1  | 1  | 1  |
-| 11                         | 0  | 1  | 0  | 0  |
-| 10                         | 1  | 1  | 1  | 1  |
+| Mapa K Segmento            |    C0    |         |        |         |
+|----------------------------|----------|---------|--------|---------|
+|                            |          |         |        |         |
+|          AinBin\CinDin     | Cin'Din' | CinDin' | CinDin | CinDin' |
+| Ain'Bin                    |    1     |    1    |    1   |    0    |
+| AinBin'                    |    1     |    1    |    1   |    1    |
+| AinBin                     |    0     |    1    |    0   |    0    |
+| AinBin'                    |    1     |    1    |    1   |    1    |
 
-> **C0 = AinBin'+Bin'Cin'+Bin'Din+Ain'Cin+Cin'Din**
+> **C0 = AinBin'+Ain'Bin + Ain'Din + DinCin' + Ain'Cin'**
+
+>>**Simplificacion - Segmento C0**
+
+>>> Agrupar por A':
+
+>>>Solución
+
+>>> C0 = AB' + A'(B + D + C') + DC'
+
 
 > ### SEGMENTO D0
 | Mapa K Segmento            | D0 |    |    |    |
