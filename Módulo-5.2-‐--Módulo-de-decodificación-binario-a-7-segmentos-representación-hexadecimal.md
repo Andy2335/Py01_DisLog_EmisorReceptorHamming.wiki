@@ -200,7 +200,7 @@
 >>> G0 = Ain(Din + Bin') + Cin(Bin' + Din') + Ain'BinCin'
 
 ## Circuito lógico del codificador binario a 7 segmentos:
-
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/2b67b0d89464db074e364965a549854039df6238/doc/imagenes/Circuito_ModDeco7SegHex.jpg" width="700">
 
 
 ## Programación VHVL del codificador:
