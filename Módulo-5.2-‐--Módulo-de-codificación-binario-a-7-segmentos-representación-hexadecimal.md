@@ -110,17 +110,21 @@
 
 ## Simplificación – Propiedades del álgebra Booleana:
 > **Sistema de Expresiones del circuito**
+
 >>A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'
 
->>B0
 
->>B0
+>>B0 = Ain'Bin'+Bin'Cin'+Bin'Din'+Ain'Cin'Din'+Ain'CinDin+AinCin'Din
 
->>B0
+>>C0 = AinBin'+Bin'Cin'+Bin'Din+Ain'Cin+Cin'Din
 
->>B0
+>>D0 = AinCin'Din' + Bin'Cin'Din'+ BinCin'Din + Ain'Bin'Cin + BinCinDin' + Bin'CinDin
 
->>B0
+>>E0 = CinDin' + CinAin + AinBin + DinBin'
+
+>>F0 = Cin'Din' + AinBin' + AinCin + Ain'BinCin' + Ain'BinDin'
+
+>>G0 = AinBin' + CinDin' + AinDin + Ain'BinCin' + Ain'Bin'Cin
 
 
 ## Circuito lógico del codificador binario a 7 segmentos:
