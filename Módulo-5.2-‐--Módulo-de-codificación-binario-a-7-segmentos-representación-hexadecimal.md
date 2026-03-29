@@ -42,6 +42,22 @@
 
 > **A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'**
 
+>**Simplificacion - Segmento A0**
+
+>>A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'
+
+>Reordenar expresión
+
+>>A0 = BinCin+Ain'Cin+AinDin'+Bin'Din'+Ain'Bin'Din'+Ain'Bin'Cin'
+
+>Agrupar por D'
+
+>>A0 = BinCin+Ain'Cin+Ain'BinDin+Din'(Ain+Bin')+AinBin'Cin'
+
+>Agrupar por A'
+
+>>A0 = Din'(Ain+Bin')+Ain'(Cin+BinDin)+BinCin+AinBin'Cin'
+
 > ### SEGMENTO B0
 | Mapa K Segmento            | B0 |    |    |    |
 |----------------------------|----|----|----|----|
@@ -110,21 +126,7 @@
 
 ## Simplificación – Propiedades del álgebra Booleana:
 
->**Simplificacion - Segmento A0**
 
->>A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'
-
->Reordenar expresión
-
->>A0 = BinCin+Ain'Cin+AinDin'+Bin'Din'+Ain'Bin'Din'+Ain'Bin'Cin'
-
->Agrupar por D'
-
->>A0 = BinCin+Ain'Cin+Ain'BinDin+Din'(Ain+Bin')+AinBin'Cin'
-
->Agrupar por A'
-
->>A0 = Din'(Ain+Bin')+Ain'(Cin+BinDin)+BinCin+AinBin'Cin'
 
 >**Simplificacion - Segmento B0**
 >>B0 = Ain'Bin'+Bin'Din'+AinDinCin'+Ain'CinDin+Ain'Cin'Din'
