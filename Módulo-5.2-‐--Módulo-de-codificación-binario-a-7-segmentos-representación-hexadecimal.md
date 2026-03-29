@@ -42,21 +42,26 @@
 
 > **A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'**
 
->**Simplificacion - Segmento A0**
+>>**Simplificacion - Segmento A0**
 
->>A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'
+>>>A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'
 
->Reordenar expresión
+>>Reordenar expresión
 
->>A0 = BinCin+Ain'Cin+AinDin'+Bin'Din'+Ain'Bin'Din'+Ain'Bin'Cin'
+>>>A0 = BinCin+Ain'Cin+AinDin'+Bin'Din'+Ain'Bin'Din'+Ain'Bin'Cin'
 
->Agrupar por D'
+>>Agrupar por D'
 
->>A0 = BinCin+Ain'Cin+Ain'BinDin+Din'(Ain+Bin')+AinBin'Cin'
+>>>A0 = BinCin+Ain'Cin+Ain'BinDin+Din'(Ain+Bin')+AinBin'Cin'
 
->Agrupar por A'
+>>Agrupar por A'
 
->>A0 = Din'(Ain+Bin')+Ain'(Cin+BinDin)+BinCin+AinBin'Cin'
+>>>A0 = Din'(Ain+Bin')+Ain'(Cin+BinDin)+BinCin+AinBin'Cin'
+
+>>Solución
+
+>>>A0 = Din'(Ain+Bin')+Ain'(Cin+BinDin)+BinCin+AinBin'Cin'
+
 
 > ### SEGMENTO B0
 | Mapa K Segmento            | B0 |    |    |    |
