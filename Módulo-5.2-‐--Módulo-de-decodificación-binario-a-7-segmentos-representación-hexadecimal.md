@@ -126,11 +126,11 @@
 
 >>**Simplificacion - Segmento D0**
 
->>> Agrupar por Ain':
+>>> Agrupar por Din' y por Din:
 
 >>>Solución
 
->>> D0 = AinBin' + Ain'(Bin + Din + Cin') + DinCin'
+>>> D0 = Din'(Ain'Bin' + BinCin + AinCin') + Din(BinCin' + Bin'Cin)
 
 
 
@@ -146,9 +146,9 @@
 
 > **E0 = CinDin' + CinAin + AinBin + Din'Bin'**
 
->>**Simplificacion - Segmento D0**
+>>**Simplificacion - Segmento E0**
 
->>> Agrupar por Ain y Bin'
+>>> Agrupar por 
 
 >>>Solución
 
