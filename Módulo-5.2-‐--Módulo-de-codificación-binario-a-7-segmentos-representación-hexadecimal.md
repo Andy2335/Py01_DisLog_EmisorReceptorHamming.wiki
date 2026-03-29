@@ -51,7 +51,7 @@
 | 11                         | 0  | 1  | 0  | 0  |
 | 10                         | 1  | 1  | 0  | 1  |
 
-> **B0 = Ain'Bin'+Bin'Cin'+Bin'Din'+Ain'Cin'Din'+Ain'CinDin+AinCin'Din**
+> **B0 = Ain'Bin'+Bin'Din'+AinDinCin'+Ain'CinDin+Ain'Cin'Din'**
 
 > ### SEGMENTO C0
 | Mapa K Segmento            | C0 |    |    |    |
@@ -109,12 +109,30 @@
 > **G0 = AinBin' + CinDin' + AinDin + Ain'BinCin' + Ain'Bin'Cin**
 
 ## Simplificación – Propiedades del álgebra Booleana:
-> **Sistema de Expresiones del circuito**
+
+>**Simplificacion - Segmento A0**
 
 >>A0 = CinBin+CinAin'+AinDin'+Bin'Din'+DinBinAin'+AinCin'Bin'
 
+>Reordenar expresión
 
->>B0 = Ain'Bin'+Bin'Cin'+Bin'Din'+Ain'Cin'Din'+Ain'CinDin+AinCin'Din
+>>A0 = BinCin+Ain'Cin+AinDin'+Bin'Din'+Ain'Bin'Din'+Ain'Bin'Cin'
+
+>Agrupar por D'
+
+>>A0 = BinCin+Ain'Cin+Ain'BinDin+Din'(Ain+Bin')+AinBin'Cin'
+
+>Agrupar por A'
+
+>>A0 = Din'(Ain+Bin')+Ain'(Cin+BinDin)+BinCin+AinBin'Cin'
+
+>**Simplificacion - Segmento B0**
+>>B0 = Ain'Bin'+Bin'Din'+AinDinCin'+Ain'CinDin+Ain'Cin'Din'
+
+
+
+
+
 
 >>C0 = AinBin'+Bin'Cin'+Bin'Din+Ain'Cin+Cin'Din
 
