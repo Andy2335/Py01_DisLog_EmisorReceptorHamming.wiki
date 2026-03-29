@@ -34,7 +34,7 @@
 | Mapa K Segmento            |    A0    |         |        |         |
 |----------------------------|----------|---------|--------|---------|
 |                            |          |         |        |         |
-|          AinBin/CinDin     | Cin'Din' | CinDin' | CinDin | CinDin' |
+|          AinBin\CinDin     | Cin'Din' | CinDin' | CinDin | CinDin' |
 | Ain'Bin                    |    1     |    0    |    1   |    1    |
 | AinBin'                    |    0     |    1    |    1   |    1    |
 | AinBin                     |    1     |    0    |    1   |    1    |
