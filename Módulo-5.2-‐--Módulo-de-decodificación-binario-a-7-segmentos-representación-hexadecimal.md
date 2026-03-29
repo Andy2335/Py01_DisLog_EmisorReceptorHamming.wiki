@@ -86,7 +86,7 @@
 >>>Obs: Compuerta XNOR: (CinDin + Cin'Din')
 
 >>Solución
->>>B0 = B'(A' + D') + A'(C ⊙ D) + A D C'
+>>>B0 = Bin'(Ain' + Din') + Ain'(Cin ⊙ Din) + Ain Din Cin'
 
 
 
