@@ -202,12 +202,7 @@
 ## Circuito lógico del codificador binario a 7 segmentos:
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/2b67b0d89464db074e364965a549854039df6238/doc/imagenes/Circuito_ModDeco7SegHex.jpg" width="700">
 
-
-_________________________________
-
-<a href="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/2b67b0d89464db074e364965a549854039df6238/doc/imagenes/Circuito_ModDeco7SegHex.jpg">
-  <img src="[ruta/imagen.png](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/2b67b0d89464db074e364965a549854039df6238/doc/imagenes/Circuito_ModDeco7SegHex.jpg)" width="300">
-</a>
+>Observación Ampliada -> Click Derecho -> Abrir en otra pestaña
 
 
 ## Programación VHVL del codificador:
