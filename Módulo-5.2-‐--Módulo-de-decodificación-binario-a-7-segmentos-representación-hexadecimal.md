@@ -210,7 +210,7 @@
 
 
 ## Generación y pruebas Testbench:
-
+[Testbench Módulo 5.2 DecoBinHexSevSeg](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/8645a96cb2ff6432892c918bdf842ca53cf58278/src/modulos/5_3sevenseg/src/sim/top_tb.sv)
 
 
 ## Encapsulamiento:
