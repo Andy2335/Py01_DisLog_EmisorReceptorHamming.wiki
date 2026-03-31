@@ -205,11 +205,10 @@
 
 >Observación Ampliada -> Click Derecho -> Abrir en otra pestaña
 
-## Configuración de pines - FPGA Nano Tang 9k
+## Configuración de pines - FPGA Nano Tanq 9k
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/708d99ca6e9fc8ee8955e89aec61a08c85fd805c/doc/imagenes/M%C3%B3dulo%20de%20codificaci%C3%B3n%20binario%20a%207%20segmentos%20con%20visualizaci%C3%B3n%20hexadecimal.png" width="700">
 
->
-
+> Observación: **Restricción** de corriente de salida de la **FPGA Nano Tanq 9k set 8mA max** utilizar salidas transistorizadas para el 7 segmentos.
 
 ## Programación VHVL del codificador:
 [Lógica Módulo 5.2 DecoBinHexSevSeg](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/8645a96cb2ff6432892c918bdf842ca53cf58278/src/modulos/5_3sevenseg/src/design/top.sv)
