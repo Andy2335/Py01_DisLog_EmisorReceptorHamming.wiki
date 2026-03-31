@@ -210,7 +210,6 @@
 
 > Observación: **Restricción** de corriente de salida de la **FPGA Nano Tanq 9k set 8mA max** utilizar
 
-
 ## Diagrama de bloques del Módulo 5.3 DecoBinHexSevSeg
 
 
