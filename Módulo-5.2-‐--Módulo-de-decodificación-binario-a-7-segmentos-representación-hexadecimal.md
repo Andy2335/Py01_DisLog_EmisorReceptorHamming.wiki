@@ -202,7 +202,13 @@
 ## Circuito lógico del codificador binario a 7 segmentos:
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/2b67b0d89464db074e364965a549854039df6238/doc/imagenes/Circuito_ModDeco7SegHex.jpg" width="700">
 
+
 >Observación Ampliada -> Click Derecho -> Abrir en otra pestaña
+
+## Configuración de pines - FPGA Nano Tang 9k
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/708d99ca6e9fc8ee8955e89aec61a08c85fd805c/doc/imagenes/M%C3%B3dulo%20de%20codificaci%C3%B3n%20binario%20a%207%20segmentos%20con%20visualizaci%C3%B3n%20hexadecimal.png" width="700">
+
+>
 
 
 ## Programación VHVL del codificador:
@@ -215,10 +221,10 @@
 
 ## Encapsulamiento:
 
-###[Código Fuente del Módulo 5.3 DecoBinHexSevSeg](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/tree/708d99ca6e9fc8ee8955e89aec61a08c85fd805c/src/modulos/5_3sevenseg)
 
-### Configuración de pines - FPGA Nano Tang 9k
-<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/708d99ca6e9fc8ee8955e89aec61a08c85fd805c/doc/imagenes/M%C3%B3dulo%20de%20codificaci%C3%B3n%20binario%20a%207%20segmentos%20con%20visualizaci%C3%B3n%20hexadecimal.png" width="700">
+[Código Fuente del Módulo 5.3 DecoBinHexSevSeg](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/tree/708d99ca6e9fc8ee8955e89aec61a08c85fd805c/src/modulos/5_3sevenseg)
+
+
 
 
 
