@@ -206,7 +206,7 @@
 
 
 ## Programación VHVL del codificador:
-
+[Lógica Módulo 5.2 DecoBinHexSevSeg](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/8645a96cb2ff6432892c918bdf842ca53cf58278/src/modulos/5_3sevenseg/src/design/top.sv)
 
 
 ## Generación y pruebas Testbench:
