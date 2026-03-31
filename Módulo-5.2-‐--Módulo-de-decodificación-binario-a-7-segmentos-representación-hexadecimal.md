@@ -214,6 +214,7 @@
 
 
 ## Encapsulamiento:
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/708d99ca6e9fc8ee8955e89aec61a08c85fd805c/doc/imagenes/M%C3%B3dulo%20de%20codificaci%C3%B3n%20binario%20a%207%20segmentos%20con%20visualizaci%C3%B3n%20hexadecimal.png" width="700">
 
 
 
