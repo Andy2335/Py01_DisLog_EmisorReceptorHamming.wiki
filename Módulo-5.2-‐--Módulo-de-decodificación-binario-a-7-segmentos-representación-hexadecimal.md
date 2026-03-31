@@ -210,10 +210,12 @@
 
 > Observación: **Restricción** de corriente de salida de la **FPGA Nano Tanq 9k set 8mA max** utilizar
 
-## Diagrama de bloques del Módulo 5.3 DecoBinHexSevSeg
-
 
 > salidas transistorizadas para el 7 segmentos.
+
+
+## Diagrama de bloques del Módulo 5.3 DecoBinHexSevSeg
+
 
 ## Programación VHVL del codificador:
 [Lógica Módulo 5.2 DecoBinHexSevSeg](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/8645a96cb2ff6432892c918bdf842ca53cf58278/src/modulos/5_3sevenseg/src/design/top.sv)
