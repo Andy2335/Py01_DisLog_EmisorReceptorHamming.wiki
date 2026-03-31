@@ -224,8 +224,8 @@
 ## Encapsulamiento:
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/01202a8879cf267496c8dca74f109e4634d11f1c/doc/imagenes/DiagramBloque%20MODBINHEX%207SEG.png" width="700">
 
-[Código Fuente del Módulo 5.3 DecoBinHexSevSeg](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/tree/708d99ca6e9fc8ee8955e89aec61a08c85fd805c/src/modulos/5_3sevenseg)
-
+[Código Fuente del Módulo 5.3 DecoBinHexSevSeg]
+(https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/tree/708d99ca6e9fc8ee8955e89aec61a08c85fd805c/src/modulos)
 
 
 
