@@ -5,7 +5,6 @@
 Este módulo implementa la codificación Hamming (7,4) con paridad par para una palabra de entrada de 4 bits.  
 Su función es recibir una palabra binaria de 4 bits y generar una palabra codificada de 7 bits, agregando 3 bits de paridad que permiten posteriormente detectar y corregir errores de un solo bit en el receptor.
 
-Este bloque forma parte del transmisor del Proyecto 1 
 
 ---
 
