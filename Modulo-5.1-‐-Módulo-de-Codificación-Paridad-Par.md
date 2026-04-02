@@ -10,7 +10,7 @@ Su función es recibir una palabra binaria de 4 bits y generar una palabra codif
 
 ## Objetivo del módulo
 
-Codificar una palabra binaria de 4 bits en formato Hamming (7,4), usando paridad par, para producir una salida de 7 bits lista para ser transmitida al siguiente subsistema.
+Codificar una palabra binaria de 4 bits en formato Hamming (7,4), usando paridad par, para producir una salida de 7 bits lista para ser transmitida al transmisor.
 
 ---
 
