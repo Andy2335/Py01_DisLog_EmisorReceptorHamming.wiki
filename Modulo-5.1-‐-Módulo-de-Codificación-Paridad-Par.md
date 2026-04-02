@@ -1,0 +1,79 @@
+# Módulo de codificación Hamming (7,4) con paridad par
+
+## Descripción general
+
+Este módulo implementa la codificación Hamming (7,4) con paridad par para una palabra de entrada de 4 bits.  
+Su función es recibir una palabra binaria de 4 bits y generar una palabra codificada de 7 bits, agregando 3 bits de paridad que permiten posteriormente detectar y corregir errores de un solo bit en el receptor.
+
+Este bloque forma parte del transmisor del Proyecto 1 
+
+---
+
+## Objetivo del módulo
+
+Codificar una palabra binaria de 4 bits en formato Hamming (7,4), usando paridad par, para producir una salida de 7 bits lista para ser transmitida al siguiente subsistema.
+
+---
+
+## Entradas y salidas
+
+### Entrada
+- `data_in[3:0]`: palabra binaria de 4 bits  
+  - `data_in[3] = d3`
+  - `data_in[2] = d2`
+  - `data_in[1] = d1`
+  - `data_in[0] = d0`
+
+### Salida
+- `code_out[6:0]`: palabra codificada Hamming (7,4)  
+  Distribución usada en este diseño:
+
+| Índice en salida | Posición Hamming | Contenido |
+|---|---:|---|
+| `code_out[6]` | 1 | `p1` |
+| `code_out[5]` | 2 | `p2` |
+| `code_out[4]` | 3 | `d3` |
+| `code_out[3]` | 4 | `p4` |
+| `code_out[2]` | 5 | `d2` |
+| `code_out[1]` | 6 | `d1` |
+| `code_out[0]` | 7 | `d0` |
+
+---
+
+## Fundamento teórico
+
+En el código Hamming (7,4), los bits de paridad se ubican en las posiciones que son potencias de 2:
+
+- Posición 1 → `p1`
+- Posición 2 → `p2`
+- Posición 4 → `p4`
+
+Los bits de datos se ubican en las posiciones restantes:
+
+- Posición 3 → `d3`
+- Posición 5 → `d2`
+- Posición 6 → `d1`
+- Posición 7 → `d0`
+
+Para paridad par, las ecuaciones utilizadas son:
+
+- `p1 = d3 ⊕ d2 ⊕ d0`
+- `p2 = d3 ⊕ d1 ⊕ d0`
+- `p4 = d2 ⊕ d1 ⊕ d0`
+
+---
+
+## Diagrama de bloques
+
+```text
+ data_in[3:0]
+      │
+      ▼
+┌──────────────────────┐
+│ Codificador Hamming  │
+│      (7,4)           │
+│    paridad par       │
+└──────────────────────┘
+      │
+      ▼
+ code_out[6:0]
