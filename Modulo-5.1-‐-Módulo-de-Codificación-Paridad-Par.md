@@ -83,3 +83,13 @@ code_out[6:0]
 
 Código fuente:
 [`design/hamming74_encoder.sv`](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/ModParidadPar/5_1%20Paridad%20Par/design/hamming74_encoder.sv)
+
+---
+
+## Ejemplo de funcionamiento verificado en simulación
+
+El caso `data_in = 4'b1011` fue probado en el testbench del módulo.
+
+Salida esperada:
+
+`code_out = 7'b0110011`
