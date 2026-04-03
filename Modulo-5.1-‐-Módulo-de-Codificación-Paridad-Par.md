@@ -78,9 +78,9 @@ Para paridad par, las ecuaciones utilizadas son:
 
 
 ---
-
 ## Código de codificación de paridad par
 
-5_1 Paridad Par/design/hamming74_encoder.sv
+Archivo fuente:
 
+`5_1 Paridad Par/design/hamming74_encoder.sv`
 ---
