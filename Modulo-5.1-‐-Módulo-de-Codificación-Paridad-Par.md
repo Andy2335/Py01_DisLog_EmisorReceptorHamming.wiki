@@ -83,4 +83,4 @@ code_out[6:0]
 
 Archivo fuente:
 
-`5_1 Paridad Par/design/hamming74_encoder.sv`
+[Ver archivo hamming74_encoder.sv](../blob/main/5_1%20Paridad%20Par/design/hamming74_encoder.sv)
