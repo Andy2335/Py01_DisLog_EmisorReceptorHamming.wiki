@@ -64,7 +64,7 @@ Para paridad par, las ecuaciones utilizadas son:
 ## Diagrama de bloques
 
 ```text
- data_in[3:0]
+data_in[3:0]
       │
       ▼
 ┌──────────────────────┐
@@ -74,13 +74,13 @@ Para paridad par, las ecuaciones utilizadas son:
 └──────────────────────┘
       │
       ▼
- code_out[6:0]
-
+code_out[6:0]
+```
 
 ---
+
 ## Código de codificación de paridad par
 
 Archivo fuente:
 
 `5_1 Paridad Par/design/hamming74_encoder.sv`
----
