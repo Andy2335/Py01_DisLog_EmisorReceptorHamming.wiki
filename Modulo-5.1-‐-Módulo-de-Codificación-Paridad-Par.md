@@ -93,3 +93,6 @@ El caso `data_in = 4'b1011` fue probado en el testbench del módulo.
 Salida esperada:
 
 `code_out = 7'b0110011`
+
+Link del código prueba: [`sim/tb_hamming74_encoder.sv`](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/ModParidadPar/5_1%20Paridad%20Par/sim/tb_hamming74_encoder.sv)
+
