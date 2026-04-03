@@ -98,9 +98,9 @@ Link del código prueba: [`sim/tb_hamming74_encoder.sv`](https://github.com/Andy
 
 ---
 
-## Ejemplo de funcionamiento
+## Ejemplo anterior. Funcionamiento 
 
-Supóngase la entrada:
+Según la entrada del ejemplo anterior:
 
 ```text
 data_in = 4'b1011
