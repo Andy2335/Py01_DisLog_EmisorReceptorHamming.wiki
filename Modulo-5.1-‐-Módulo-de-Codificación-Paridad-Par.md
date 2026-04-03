@@ -1,14 +1,13 @@
 # Módulo de codificación Hamming (7,4) con paridad par
 
-## Descripción general
-
+## Descripción del Módulo
 Este módulo implementa la codificación Hamming (7,4) con paridad par para una palabra de entrada de 4 bits.  
 Su función es recibir una palabra binaria de 4 bits y generar una palabra codificada de 7 bits, agregando 3 bits de paridad que permiten posteriormente detectar y corregir errores de un solo bit en el receptor.
 
 
 ---
 
-## Objetivo del módulo
+## Objetivo 
 
 Codificar una palabra binaria de 4 bits en formato Hamming (7,4), usando paridad par, para producir una salida de 7 bits lista para ser transmitida al transmisor.
 
@@ -39,7 +38,7 @@ Codificar una palabra binaria de 4 bits en formato Hamming (7,4), usando paridad
 
 ---
 
-## Fundamento teórico
+## Fundamento del Código Hamming
 
 En el código Hamming (7,4), los bits de paridad se ubican en las posiciones que son potencias de 2:
 
