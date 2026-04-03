@@ -61,20 +61,31 @@ Para paridad par, las ecuaciones utilizadas son:
 
 ---
 
-## Diagrama de bloques
+## Diagrama del módulo Hamming (7,4)
 
 ```text
-data_in[3:0]
-      │
-      ▼
-┌──────────────────────┐
-│ Codificador Hamming  │
-│      (7,4)           │
-│    paridad par       │
-└──────────────────────┘
-      │
-      ▼
-code_out[6:0]
+                    ┌──────────────────────────────┐
+                    │      Mod 5.1                 │
+                    │   Hamming Encoder (7,4)      │
+                    │        Paridad Par           │
+                    └──────────────────────────────┘
+       PIN25  data_in[0] ───────────────►
+       PIN26  data_in[1] ───────────────►
+       PIN27  data_in[2] ───────────────►
+       PIN28  data_in[3] ───────────────►
+
+       PIN29  err_sw[0]  ───────────────►
+       PIN30  err_sw[1]  ───────────────►
+       PIN33  err_sw[2]  ───────────────►
+
+       ◄────────────── code_out[0]  PIN79
+       ◄────────────── code_out[1]  PIN80
+       ◄────────────── code_out[2]  PIN81
+       ◄────────────── code_out[3]  PIN82
+       ◄────────────── code_out[4]  PIN83
+       ◄────────────── code_out[5]  PIN84
+       ◄────────────── code_out[6]  PIN85
+```
 ```
 
 ---
