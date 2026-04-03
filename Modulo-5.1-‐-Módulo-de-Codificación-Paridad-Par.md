@@ -96,3 +96,54 @@ Salida esperada:
 
 Link del código prueba: [`sim/tb_hamming74_encoder.sv`](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/ModParidadPar/5_1%20Paridad%20Par/sim/tb_hamming74_encoder.sv)
 
+---
+
+## Ejemplo de funcionamiento
+
+Supóngase la entrada:
+
+```text
+data_in = 4'b1011
+```
+
+Entonces:
+
+```text
+d3 = 1
+d2 = 0
+d1 = 1
+d0 = 1
+```
+
+### Cálculo de bits de paridad
+
+```text
+p1 = d3 ⊕ d2 ⊕ d0
+p1 = 1 ⊕ 0 ⊕ 1 = 0
+
+p2 = d3 ⊕ d1 ⊕ d0
+p2 = 1 ⊕ 1 ⊕ 1 = 1
+
+p4 = d2 ⊕ d1 ⊕ d0
+p4 = 0 ⊕ 1 ⊕ 1 = 0
+```
+
+### Salida codificada
+
+```text
+code_out = {p1,p2,d3,p4,d2,d1,d0}
+code_out = 0110011
+```
+
+---
+
+## Tabla de ejemplo
+
+| data_in | p1 | p2 | p4 | code_out |
+|-------|---|---|---|---------|
+| 0000 | 0 | 0 | 0 | 0000000 |
+| 0001 | 1 | 1 | 1 | 1101001 |
+| 0010 | 0 | 1 | 1 | 0101010 |
+| 0011 | 1 | 0 | 0 | 1000011 |
+| 1011 | 0 | 1 | 0 | 0110011 |
+
