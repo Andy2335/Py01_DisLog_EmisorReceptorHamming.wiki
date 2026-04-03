@@ -82,5 +82,4 @@ code_out[6:0]
 ## Código de codificación de paridad par
 
 Archivo fuente:
-
-[Ver archivo hamming74_encoder.sv](../../blob/main/5_1%20Paridad%20Par/design/hamming74_encoder.sv)
+[`design/hamming74_encoder.sv`](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/ModParidadPar/5_1%20Paridad%20Par/design/hamming74_encoder.sv)
