@@ -86,7 +86,6 @@ Para paridad par, las ecuaciones utilizadas son:
        ◄────────────── code_out[5]  PIN84
        ◄────────────── code_out[6]  PIN85
 ```
-```
 
 ---
 
