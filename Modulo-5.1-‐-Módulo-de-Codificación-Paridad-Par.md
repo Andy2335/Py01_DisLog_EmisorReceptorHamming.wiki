@@ -75,3 +75,7 @@ Para paridad par, las ecuaciones utilizadas son:
       │
       ▼
  code_out[6:0]
+
+## Código de codificación de paridad par
+
+5_1 Paridad Par/design/hamming74_encoder.sv
