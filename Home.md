@@ -1,1 +1,2 @@
-Welcome to the Py01_DisLog_EmisorReceptorHamming wiki!
+# Módulo transmisor con algoritmo Hamming
+
