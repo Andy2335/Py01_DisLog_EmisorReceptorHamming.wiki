@@ -1,2 +1,2 @@
-# Módulo transmisor con algoritmo Hamming
+# Transmisor con algoritmo Hamming
 
