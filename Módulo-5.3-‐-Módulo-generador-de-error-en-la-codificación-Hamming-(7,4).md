@@ -8,8 +8,10 @@
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/38f048b3ad924cee89513b90348bd02ffc368951/doc/imagenes/Mod5_3GenError.png" width="700">
 
 ## Tabla 1.
+
+
 ## Circuito
-<img src="" width="700">
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/1c8a82287be38069a902b28ea9b89f22b162aa4c/doc/imagenes/CircuitoGenError.jpg" width="700">
 >Observación Ampliada -> Click Derecho -> Abrir en otra pestaña
 
 
