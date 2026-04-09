@@ -18,6 +18,7 @@
 >Observación Ampliada -> Click Derecho -> Abrir en otra pestaña
 
 ## Configuración de pines - FPGA Nano Tanq 9k:
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/e16aed143cce0d5a341fe56f3ef56d7b4f8522d8/doc/imagenes/MOD%205_3%20PINOUT.png" width="700">
 
 ## Programación VHVL del módulo generador de error:
 [Lógica Módulo 5.3 GenError](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/1c8a82287be38069a902b28ea9b89f22b162aa4c/src/modulos/5_3GenError/src/design/top.sv)
