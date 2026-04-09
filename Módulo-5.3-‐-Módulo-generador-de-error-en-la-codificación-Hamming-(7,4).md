@@ -11,8 +11,9 @@
 > Se toma como ejemplo una palabra de 7 bits que contempla 3bits de paridad y 4bits de datos implementando el algoritmo Hamming (7,4). Ej.(1111111) este representa el mensaje a transmitir y el módulo generador de error debe ser capaz de alterar 1bit a la vez cada uno de los bits en el complemento del bit original correspondiente. Por lo tanto se toma este ejemplo y se genera la tabla de verdad que representa este comportamiento.
 
 ## Tabla 1. Tabla de verdad del generador de error:
-| Cadena Error           |    |    |           Bits Transferencia |    |    |    |    |    |
-|------------------------|----|----|--------------------|----|----|----|----|----|----|----|
+
+| Cadena Error           |    |    | Bits Transferencia |    |    |    |    |    |
+|------------------------|----|----|--------------------|----|----|----|----|----|
 | Posición<br>BitErroneo | E3 | E2 | E1                 | T7 | T6 | T5 | T4 | T3 | T2 | T1 |
 | No Error               | 0  | 0  | 0                  | 1  | 1  | 1  | 1  | 1  | 1  | 1  |
 | bit1                   | 0  | 0  | 1                  | 1  | 1  | 1  | 1  | 1  | 1  | 0  |
