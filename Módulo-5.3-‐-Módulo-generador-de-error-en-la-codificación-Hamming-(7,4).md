@@ -13,6 +13,10 @@
 ## Tabla 1. Tabla de verdad del generador de error:
 
 | Cadena Error           |    |    |    |      |Bits Transferencia |    |    |    |
+
+
+
+
 |------------------------|----|----|----|------|----|----|----|----|----|----|----|
 | Posición<br>BitErroneo | E3 | E2 | E1 |      | T7 | T6 | T5 | T4 | T3 | T2 | T1 |
 | No Error               | 0  | 0  | 0  |      | 1  | 1  | 1  | 1  | 1  | 1  | 1  |
