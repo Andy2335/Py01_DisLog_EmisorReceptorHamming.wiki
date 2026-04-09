@@ -13,6 +13,9 @@ Codificar una palabra binaria de 4 bits en formato Hamming (7,4), usando paridad
 
 ---
 
+## Diagrama de bloques:
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/b3750da508aa32642bcd2d97f5dc79d9d07d7d1c/doc/imagenes/MOD%20Hamming.png" width="700">
+
 ## Entradas y salidas
 
 ### Entrada
