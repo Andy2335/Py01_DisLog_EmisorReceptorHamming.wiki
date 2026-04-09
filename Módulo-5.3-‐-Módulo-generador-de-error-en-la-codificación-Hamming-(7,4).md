@@ -7,22 +7,25 @@
 ## Diagrama de bloques:
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/38f048b3ad924cee89513b90348bd02ffc368951/doc/imagenes/Mod5_3GenError.png" width="700">
 
-## Tabla 1.
+## Tabla 1. Tabla de verdad del generador de error:
 
+## Análisis de los resultados de la tabla de verdad:
+>
 
-## Circuito combinacional del generador de error 
+## Circuito combinacional del generador de error:
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/1c8a82287be38069a902b28ea9b89f22b162aa4c/doc/imagenes/CircuitoGenError.jpg" width="700">
 >Observación Ampliada -> Click Derecho -> Abrir en otra pestaña
 
+## Configuración de pines - FPGA Nano Tanq 9k:
 
-## Programación VHVL del codificador:
-
-
+## Programación VHVL del módulo generador de error:
+[Lógica Módulo 5.3 GenError](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/1c8a82287be38069a902b28ea9b89f22b162aa4c/src/modulos/5_3GenError/src/design/top.sv)
 
 ## Generación y pruebas Testbench:
-
+[Testbench Módulo 5.3 GenError](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/1c8a82287be38069a902b28ea9b89f22b162aa4c/src/modulos/5_3GenError/src/sim/top_tb.sv)
 
 ## Encapsulamiento:
+[Código Fuente del Módulo 5.3 GenError](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/tree/1c8a82287be38069a902b28ea9b89f22b162aa4c/src/modulos/5_3GenError/src)
 
 
 
