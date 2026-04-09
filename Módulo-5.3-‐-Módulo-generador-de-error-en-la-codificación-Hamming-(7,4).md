@@ -14,6 +14,7 @@
 
 ## Circuito combinacional del generador de error:
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/1c8a82287be38069a902b28ea9b89f22b162aa4c/doc/imagenes/CircuitoGenError.jpg" width="700">
+
 >Observación Ampliada -> Click Derecho -> Abrir en otra pestaña
 
 ## Configuración de pines - FPGA Nano Tanq 9k:
