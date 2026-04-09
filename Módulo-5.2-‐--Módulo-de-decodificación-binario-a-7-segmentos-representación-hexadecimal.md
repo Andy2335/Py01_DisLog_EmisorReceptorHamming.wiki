@@ -1,3 +1,6 @@
+## Descripción:
+> Este módulo implementa un decodificador que sea capaz de tomar una cadena de 4 bits que representan números del 0 al 15 en sistema hexadecimal y representarla visualmente en un display de 7 segmentos. Utilizando lógica combinacional programada en la FPGA Nano Tang 9k como plataforma de desarrollo y con su respectivo montaje en placa de pruebas.
+
 ## Objetivo:
 > Generar un código HVL para la FPGA Nano Tang 9k que decodifique un número binario de 4 bits para que un 7 segmentos pueda mostrar en formato hexadecimal estos números.
 
