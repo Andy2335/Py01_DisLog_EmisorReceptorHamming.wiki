@@ -27,7 +27,7 @@
 
 
 ## Análisis de los resultados de la tabla de verdad:
->
+> Se puede análisar desde un enfoque tradicional mediante POS (Product of sums), en lugar de esto se obseva que para cambiar un bit de posición se requiere cada una de las operaciones especificas de cada cadena de error y mediante una compuerta XNOR variar la salida de cada bit dependiendo del caso.
 
 ## Circuito combinacional del generador de error:
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/1c8a82287be38069a902b28ea9b89f22b162aa4c/doc/imagenes/CircuitoGenError.jpg" width="700">
