@@ -60,5 +60,7 @@ Las ondas permiten verificar visualmente que:
 
 Captura de pantalla de la simulación de ondas del código:
 
-<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/Captura%20de%20pantalla%202026-04-09%20223112.png" width="700">
+<a href="https://raw.githubusercontent.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/main/doc/imagenes/Captura%20de%20pantalla%202026-04-09%20223112.png">
+  <img src="https://raw.githubusercontent.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/main/doc/imagenes/Captura%20de%20pantalla%202026-04-09%20223112.png" width="700">
+</a>
 
