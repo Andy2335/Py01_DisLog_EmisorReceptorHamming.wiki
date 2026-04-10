@@ -31,7 +31,13 @@ Para cada prueba:
 - Si el resultado es correcto → muestra "OK"
 - Si hay error → muestra "ERROR"
 
-Esto dentro del código, cuando se ejecuta en la terminal, "make test", a conntinuación, el código del testbench:
+Esto dentro del código, cuando se ejecuta en la terminal, "make test", a continuación, el código del testbench:
 
 [Ver código del testbench](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/DepuracionModulos/src/Emisor/sim/top_tb.sv)
+
+Capturas de pantalla de la simulación correcta del código:
+
+![Testbench](./images/Captura de pantalla 2026-04-09 221248.png)
+
+
 
