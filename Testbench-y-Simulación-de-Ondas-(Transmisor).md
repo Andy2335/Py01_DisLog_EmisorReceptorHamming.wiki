@@ -1,0 +1,32 @@
+#Testbench y Simulación – Emisor Hamming (7,4)
+
+---
+
+## Objetivo del Testbench:
+
+El Testbench en la programación funciona para verificar el correcto funcionamiento del módulo "top", el cual implementa:
+
+- Codificación Hamming (7,4)
+- Inserción de errores 
+- Visualización del dato en display de 7 segmentos
+
+Y busca comprobar con esto que el código Hamming generado es correcto, la inserción de errores funciona correctamente y la salida coincide con lo esperado en todos los casos
+
+---
+
+## Descripción del Testbench:
+
+El archivo "top_tb.sv" realiza pruebas automáticas sobre el módulo "top".
+
+El testbench lo que hace en la práctica es recorrer todos los valores posibles de "data_in" (0000 a 1111), aplica diferentes valores de "BitError" (0 a 7) y por último, compara la salida obtenida con la salida esperada.
+
+### Validación:
+
+Para cada prueba:
+
+- Si el resultado es correcto → muestra "OK"
+- Si hay error → muestra "ERROR"
+
+Esto dentro del código, cuando se ejecuta en la terminal, "make test"
+Ejemplo de salida:
+
