@@ -47,7 +47,7 @@ Capturas de pantalla de la simulación correcta del código:
 
 ## Sumulación de Ondas:
 
-Las formas de onda obtenidas fueron por medio de la función GTKWave, que permite visualizar el comportamiento temporal de un sistema. A través de estas simulaciones se puede observar cómo evolucionan las señales internas del módulo "top" en función de las entradas "data_in" y "BitError".
+Las formas de onda obtenidas fueron por medio de la función GTKWave con "make wv" en la terminal , que permite visualizar el comportamiento temporal de un sistema. A través de estas simulaciones se puede observar cómo evolucionan las señales internas del módulo "top" en función de las entradas "data_in" y "BitError".
 
 ### Validación:
 
