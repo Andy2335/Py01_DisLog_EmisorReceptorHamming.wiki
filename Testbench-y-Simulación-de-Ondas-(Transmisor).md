@@ -4,7 +4,7 @@
 
 ## Objetivo del Testbench:
 
-El Testbench en la programación funciona para verificar el correcto funcionamiento del módulo "top", el cual implementa:
+El Testbench en la programación funciona para verificar el correcto funcionamiento del módulo "top", el cual incluye:
 
 - Codificación Hamming (7,4)
 - Inserción de errores 
