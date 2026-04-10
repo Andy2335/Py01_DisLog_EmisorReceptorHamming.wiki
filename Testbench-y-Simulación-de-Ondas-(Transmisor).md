@@ -18,7 +18,11 @@ Y busca comprobar con esto que el código Hamming generado es correcto, la inser
 
 El archivo "top_tb.sv" realiza pruebas automáticas sobre el módulo "top".
 
-El testbench lo que hace en la práctica es recorrer todos los valores posibles de "data_in" (0000 a 1111), aplica diferentes valores de "BitError" (0 a 7) y por último, compara la salida obtenida con la salida esperada.
+El testbench lo que hace en la práctica es:
+
+ - Recorrer todos los valores posibles de "data_in" (0000 a 1111)
+ - Aplica diferentes valores de "BitError" (0 a 7) y por último
+ - Compara la salida obtenida con la salida esperada.
 
 ### Validación:
 
