@@ -39,5 +39,7 @@ Capturas de pantalla de la simulación correcta del código:
 
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/Captura%20de%20pantalla%202026-04-09%20221248.png" width="700">
 
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/Captura%20de%20pantalla%202026-04-09%20221305.png" width="700">
+
 
 
