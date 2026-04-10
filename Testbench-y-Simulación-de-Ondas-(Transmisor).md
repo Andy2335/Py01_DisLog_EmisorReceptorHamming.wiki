@@ -29,5 +29,5 @@ Para cada prueba:
 
 Esto dentro del código, cuando se ejecuta en la terminal, "make test", a conntinuación, el código del testbench:
 
-[Ver código del testbench](./sim/top_tb.sv)
+[Ver código del testbench](https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/DepuracionModulos/src/Emisor/sim/top_tb.sv)
 
