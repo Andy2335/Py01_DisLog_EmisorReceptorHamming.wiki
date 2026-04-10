@@ -27,6 +27,7 @@ Para cada prueba:
 - Si el resultado es correcto → muestra "OK"
 - Si hay error → muestra "ERROR"
 
-Esto dentro del código, cuando se ejecuta en la terminal, "make test"
-Ejemplo de salida:
+Esto dentro del código, cuando se ejecuta en la terminal, "make test", a conntinuación, el código del testbench:
+
+[Ver código del testbench](./sim/top_tb.sv)
 
