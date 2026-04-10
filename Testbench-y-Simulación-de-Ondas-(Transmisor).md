@@ -37,7 +37,7 @@ Esto dentro del código, cuando se ejecuta en la terminal, "make test", a contin
 
 Capturas de pantalla de la simulación correcta del código:
 
-![Testbench](./imagenes/Captura de pantalla 2026-04-09 221248.png)
+![Texto alternativo](./imagenes/Captura de pantalla 2026-04-09 221248.png)
 
 
 
