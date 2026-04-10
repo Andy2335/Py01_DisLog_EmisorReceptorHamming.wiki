@@ -37,7 +37,7 @@ Esto dentro del código, cuando se ejecuta en la terminal, "make test", a contin
 
 Capturas de pantalla de la simulación correcta del código:
 
-![onda](./doc/imagenes/Captura%20de%20pantalla%202026-04-09%20221248.png)
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/Captura%20de%20pantalla%202026-04-09%20221248.png" width="700">
 
 
 
