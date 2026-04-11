@@ -79,7 +79,7 @@ t_p = \frac{77,6\ \text{ns}}{2(5)} = \frac{77,6\ \text{ns}}{10} \approx 7,76\ \t
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(5).png" width="700">
 
 ## Conclusión
-El oscilador de 5 inversores generó una señal periódica, cuya frecuencia depende del retardo de propagación de las compuertas. Se obtuvo un retardo aproximado de 7,76 ns, confirmando que al aumentar el número de inversores, disminuye la frecuencia debido al mayor tiempo de propagación entre estas.
+El oscilador de 5 inversores generó una señal periódica, cuya frecuencia depende del retardo de propagación de las compuertas. Se obtuvo un retardo aproximado de 7,76 ns confirmando que al aumentar el número de inversores, disminuye la frecuencia debido al mayor tiempo de propagación entre estas.
 
 
 ---
@@ -144,7 +144,6 @@ t_p = \frac{25.8\ \text{ns}}{2(3)} = \frac{25.8\ \text{ns}}{6} \approx 4.3\ \tex
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(3).png" width="700">
 
 ## Conclusión
-
 El oscilador de 3 inversores presentó una mayor frecuencia debido al menor número de compuertas en el circuito. Se obtuvo un retardo de propagación aproximado de 4.3 ns, confirmando que al disminuir la cantidad de inversores, aumenta la frecuencia de oscilación.
 ---
 
@@ -207,7 +206,6 @@ t_p = \frac{28,17\ \text{ns}}{2(3)} = \frac{28,17\ \text{ns}}{6} \approx 4,7\ \t
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(3)%201M.png" width="700">
 
 ## Conclusión
-
 El uso de un cable largo de 1 m provocó una disminución en la frecuencia de oscilación y un ligero aumento en el retardo de propagación. Esto se debe a los efectos parásitos del cable, como la capacitancia e inductancia, que afectan el comportamiento del circuito.
 ---
 
@@ -238,5 +236,4 @@ Debido a que este punto es altamente sensible, pequeñas perturbaciones y ruido 
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(1)%20SIN%20C.png" width="700">
 
 ## Conclusión
-
 El inversor por si solo no genera oscilación, sino que se establece en un voltaje cercano al umbral. La señal es inestable debido al ruido, pero al agregar el capacitor se logra estabilizar, demostrando el comportamiento del inversor en su región de transición.
