@@ -228,9 +228,7 @@ Para realizar este caso se utilizó una sola compuerta, conectando la salida dir
 
 ## Análisis para 1 inversor
 
-Al conectar la salida del inversor directamente con su entrada, el circuito entra en una condición inestable, ya que el inversor no puede definir si debe estar en estado lógico alto o bajo. Entonces, el sistema se establece en un punto intermedio  que corresponde al umbral de conmutación, que en el caso del 74LS04 se encuentra aproximadamente entre 1.2 V y 1.5 V. Experimentalmente se observó un valor cercano a 1.36 V.
-
-Debido a que este punto es altamente sensible, pequeñas perturbaciones y ruido generan oscilaciones de baja amplitud y alta frecuencia. Para estabilizar la señal, se conecta un capacitor de 0.01 µF entre el nodo y tierra, lo que permite filtrar el ruido y obtener un voltaje más constante. 
+Al conectar la salida del inversor directamente con la entrada, el circuito entra en una condición inestable, ya que el inversor no puede definir si debe estar en estado lógico alto o bajo. Entonces, el sistema se establece en un punto intermedio  que corresponde al umbral de conmutación, que en el caso del 74LS04 se encuentra aproximadamente entre 1.2 V y 1.5 V. Experimentalmente se observó un valor cercano a 1.36 V. Este punto es sensible, entonces, pequeñas perturbaciones y ruido hacen que las oscilaciones sean de baja amplitud y alta frecuencia. Para estabilizar la señal, se conecta un capacitor de 0.01 µF entre el nodo y tierra, lo que permite filtrar el ruido y obtener un voltaje más constante. 
 
 
 ## Imagen del osciloscopio
