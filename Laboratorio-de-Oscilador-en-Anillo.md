@@ -79,7 +79,6 @@ t_p = \frac{77,6\ \text{ns}}{2(5)} = \frac{77,6\ \text{ns}}{10} \approx 7,76\ \t
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(5).png" width="700">
 
 ## Conclusión
-
 El oscilador de 5 inversores generó una señal periódica, cuya frecuencia depende del retardo de propagación de las compuertas. Se obtuvo un retardo aproximado de 7,76 ns, confirmando que al aumentar el número de inversores, disminuye la frecuencia debido al mayor tiempo de propagación entre estas.
 
 
