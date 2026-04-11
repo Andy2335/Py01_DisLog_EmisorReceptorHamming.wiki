@@ -144,6 +144,9 @@ t_p = \frac{25.8\ \text{ns}}{2(3)} = \frac{25.8\ \text{ns}}{6} \approx 4.3\ \tex
 
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(3).png" width="700">
 
+## Conclusión
+
+El oscilador de 3 inversores presentó una mayor frecuencia debido al menor número de compuertas en el circuito. Se obtuvo un retardo de propagación aproximado de 4.3 ns, confirmando que al disminuir la cantidad de inversores, aumenta la frecuencia de oscilación.
 ---
 
 ## Oscilador con 3 inversores (Con cable de 1m):
@@ -204,6 +207,9 @@ t_p = \frac{28,17\ \text{ns}}{2(3)} = \frac{28,17\ \text{ns}}{6} \approx 4,7\ \t
 
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(3)%201M.png" width="700">
 
+## Conclusión
+
+El uso de un cable largo de 1 m provocó una disminución en la frecuencia de oscilación y un ligero aumento en el retardo de propagación. Esto se debe a los efectos parásitos del cable, como la capacitancia e inductancia, que afectan el comportamiento del circuito.
 ---
 
 ## Oscilador con 1 inversor (Con y sin capacitor de 0.01μF):
@@ -230,5 +236,5 @@ Debido a que este punto es altamente sensible, pequeñas perturbaciones y ruido 
 
 ## Imagen del osciloscopio
 
- <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/CIRCUITO%20(1).jpg" width="700">
+ <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(1)%20SIN%20C.png" width="700">
 
