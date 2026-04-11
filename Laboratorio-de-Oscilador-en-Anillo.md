@@ -238,3 +238,6 @@ Debido a que este punto es altamente sensible, pequeñas perturbaciones y ruido 
 
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(1)%20SIN%20C.png" width="700">
 
+## Conclusión
+
+El inversor por si solo no genera oscilación, sino que se establece en un voltaje cercano al umbral. La señal es inestable debido al ruido, pero al agregar el capacitor se logra estabilizar, demostrando el comportamiento del inversor en su región de transición.
