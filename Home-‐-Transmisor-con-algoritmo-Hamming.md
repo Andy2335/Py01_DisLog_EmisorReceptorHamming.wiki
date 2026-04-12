@@ -1,2 +1,0 @@
-# Transmisor con algoritmo Hamming
-
