@@ -1,7 +1,0 @@
-- Home
-- 1. Introducción
-- 2. Marco Teórico
-- 3. Diseño
-- 4. Implementación
-- 5. Resultados
-- 6. Referencias
