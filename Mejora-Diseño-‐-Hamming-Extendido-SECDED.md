@@ -13,11 +13,6 @@
 > ### Paso 2: Calcular bit de paridad global "Bit 8"
 > ### Paso 3: Simular la transmisión - "Errores"
 
-## Módulo de decodificación Hamming - Receptor
-> ### Paso 1: Calcular el síndrome de los datos recibidos
-> ### Paso 2: Calcular bit paridad global de los datos recibidos
-> ### Paso 3: Verificar la transmisión - Resultados posibles
-
 
 
 
