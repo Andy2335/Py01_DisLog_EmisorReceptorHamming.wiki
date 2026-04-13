@@ -41,15 +41,4 @@ Responsable de:
 4. Corregir error automáticamente.
 5. Recuperar palabra original.
 
-
-## Sistema Emisor-Receptor con Código Hamming Extendido (8,4)
-
-## Laboratorio construcción de un Oscilador en Anillo 
-
-
-## Descripción General
-
-
-## Arquitectura del Sistema
-
-
+[Enlace al Receptor](https://github.com/GabrielChavarria/proyecto1-dise-o-logico/wiki)
