@@ -32,6 +32,9 @@ Responsable de:
 ### Circuito lógico
 <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/72acfdb7f2096a860ce7f8336c35dc0469f61547/doc/imagenes/DiagramaConexi%C3%B3nEmisor.jpg" width="700">
 
+### Implementación Circuito
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/ed75d05014ae4b4bd7023ea22161bb1d16848676/doc/imagenes/Implementacion1.jpeg" width="700">
+
 ### Receptor
 Responsable de:
 
