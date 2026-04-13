@@ -6,7 +6,8 @@
 # Implementación Algoritmo Hamming Extendido (8,4)
 > El Algoritmo Hamming Extendido...
 
-![alt](url)
+### Implementación Circuito
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/dcfcb58c3dc561f73e9605b65c5b710d85947c73/doc/imagenes/Circuito.jpeg" width="700">
 
 ## Módulo de codificación Hamming - Emisor
 > ### Paso 1: Implementar codificación Hamming (7, 4) "Normal"
