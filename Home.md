@@ -29,8 +29,8 @@ Responsable de:
 3. Permitir inserción manual de error.
 4. Transmitir palabra de 7 bits.
 
-### Diagrama de bloques y circuito lógico
-
+### Circuito lógico
+<img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/72acfdb7f2096a860ce7f8336c35dc0469f61547/doc/imagenes/DiagramaConexi%C3%B3nEmisor.jpg" width="700">
 
 ### Receptor
 Responsable de:
