@@ -117,7 +117,7 @@ f = 21,3\ \text{MHz}
 Por lo tanto, el período es:
 
 ```math
-T = \frac{1}{f} = \frac{1}{21,3\ \text{MHz}} \approx 43,95\ \text{ns}
+T = \frac{1}{f} = \frac{1}{21,3\ \text{MHz}} \approx 46,95\ \text{ns}
 ```
 
 Para un oscilador en anillo:
