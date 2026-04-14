@@ -34,20 +34,20 @@ Para realizar el oscilador con 5 compuertas NOT, se tuvieron que realizar la con
 
 ## Circuito armado:
 
- <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/CIRCUITO%201%20(5).jpg" width="700">
+ <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/Circuito%205%20compuertas.jpg" width="700">
 
 ## Cálculo para 5 inversores
 
 Se midió una frecuencia de:
 
 ```math
-f = 12,88\ \text{MHz}
+f = 10,3\ \text{MHz}
 ```
 
 Por lo tanto, el período es:
 
 ```math
-T = \frac{1}{f} = \frac{1}{12,88\ \text{MHz}} \approx 77,6\ \text{ns}
+T = \frac{1}{f} = \frac{1}{10,3\ \text{MHz}} \approx 97\ \text{ns}
 ```
 
 Para un oscilador en anillo:
@@ -71,12 +71,17 @@ N = 5
 Sustituyendo:
 
 ```math
-t_p = \frac{77,6\ \text{ns}}{2(5)} = \frac{77,6\ \text{ns}}{10} \approx 7,76\ \text{ns}
+t_p = \frac{97\ \text{ns}}{2(5)} = \frac{97\ \text{ns}}{10} \approx 9,7\ \text{ns}
 ```
 
-## Imagen del osciloscopio
+## Imagen del osciloscopio analógico:
 
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(5).png" width="700">
+
+
+## Imagen del osciloscopio digital:
+
+ <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/5%20diodos.png" width="700">
 
 ## Conclusión
 El oscilador de 5 inversores generó una señal periódica, cuya frecuencia depende del retardo de propagación de las compuertas. Se obtuvo un retardo aproximado de 7,76 ns confirmando que al aumentar el número de inversores, disminuye la frecuencia debido al mayor tiempo de propagación entre estas.
@@ -97,22 +102,22 @@ Para realizar el oscilador con 3 compuertas NOT, se tuvieron que realizar la con
 | 6             |1
 
 
-## *Circuito armado
+## Circuito armado
 
- <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/CIRCUITO%203%20-%201M.jpg" width="700">
+ <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/Circuito%203%20compuertas%20cable%20normal.jpg" width="700">
 
 ## Cálculo para 3 inversores
 
 Se midió una frecuencia de:
 
 ```math
-f = 38,8\ \text{MHz}
+f = 21,3\ \text{MHz}
 ```
 
 Por lo tanto, el período es:
 
 ```math
-T = \frac{1}{f} = \frac{1}{38,8\ \text{MHz}} \approx 25,8\ \text{ns}
+T = \frac{1}{f} = \frac{1}{21,3\ \text{MHz}} \approx 43,95\ \text{ns}
 ```
 
 Para un oscilador en anillo:
@@ -136,12 +141,15 @@ N = 3
 Sustituyendo:
 
 ```math
-t_p = \frac{25.8\ \text{ns}}{2(3)} = \frac{25.8\ \text{ns}}{6} \approx 4.3\ \text{ns}
+t_p = \frac{46,95\ \text{ns}}{2(3)} = \frac{46,95\ \text{ns}}{6} \approx 7,83\ \text{ns}
 ```
-
-## Imagen del osciloscopio
+## Imagen del osciloscopio analógico:
 
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(3).png" width="700">
+
+## Imagen del osciloscopio digital:
+
+ <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/3%20diodos%20normal.png" width="700">
 
 ## Conclusión
 El oscilador de 3 inversores presentó una mayor frecuencia debido al menor número de compuertas en el circuito. Se obtuvo un retardo de propagación aproximado de 4,3 ns confirmando que al disminuir la cantidad de inversores, aumenta la frecuencia de oscilación.
@@ -162,20 +170,20 @@ Para realizar este caso, las conexiones fueron las mismas, tanto de entrada como
 
 ## Circuito armado:
 
- <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/CIRCUITO%203%20-%201M.jpg">
+ <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/Circuito%203%20cumpuertas%20cable%20largo.jpg">
 
 ## Cálculo para 3 inversores (Con cable de 1m)
 
 Se midió una frecuencia de:
 
 ```math
-f = 35,5\ \text{MHz}
+f = 19,4\ \text{MHz}
 ```
 
 Por lo tanto, el período es:
 
 ```math
-T = \frac{1}{f} = \frac{1}{35,5\ \text{MHz}} \approx 28,17\ \text{ns}
+T = \frac{1}{f} = \frac{1}{19,4\ \text{MHz}} \approx 51,5\ \text{ns}
 ```
 
 Para un oscilador en anillo:
@@ -199,12 +207,16 @@ N = 3
 Sustituyendo:
 
 ```math
-t_p = \frac{28,17\ \text{ns}}{2(3)} = \frac{28,17\ \text{ns}}{6} \approx 4,7\ \text{ns}
+t_p = \frac{51,5\ \text{ns}}{2(3)} = \frac{51,5\ \text{ns}}{6} \approx 8,58\ \text{ns}
 ```
 
-## Imagen del osciloscopio
+## Imagen del osciloscopio analógico:
 
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(3)%201M.png" width="700">
+
+## Imagen del osciloscopio digital:
+
+<img src="hhttps://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/3%20diodos%201metro.png" width="700">
 
 ## Conclusión
 El uso de un cable largo de 1 m provocó una disminución en la frecuencia de oscilación y un ligero aumento en el retardo de propagación. Esto se debe a los efectos parásitos del cable, como la capacitancia e inductancia, que afectan el comportamiento del circuito.
@@ -224,14 +236,14 @@ Para realizar este caso se utilizó una sola compuerta, conectando la salida dir
 
 ## Circuito armado:
 
- <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/CIRCUITO%20(1).jpg" width="700">
+ <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/1%20compuerta.jpg" width="700">
 
 ## Análisis para 1 inversor
 
 Al conectar la salida del inversor directamente con la entrada, el circuito entra en una condición inestable, ya que el inversor no puede definir si debe estar en estado lógico alto o bajo. Entonces, el sistema se establece en un punto intermedio  que corresponde al umbral de conmutación, que en el caso del 74LS04 se encuentra aproximadamente entre 1.2 V y 1.5 V. Experimentalmente se observó un valor cercano a 1.36 V. Este punto es sensible, entonces, pequeñas perturbaciones y ruido hacen que las oscilaciones sean de baja amplitud y alta frecuencia. Para estabilizar la señal, se conecta un capacitor de 0.01 µF entre el nodo y tierra, lo que permite filtrar el ruido y obtener un voltaje más constante. 
 
 
-## Imagen del osciloscopio
+## Imagen del osciloscopio:
 
  <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/OSCILOSCOPIO%20(1)%20SIN%20C.png" width="700">
 
