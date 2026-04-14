@@ -216,7 +216,7 @@ t_p = \frac{51,5\ \text{ns}}{2(3)} = \frac{51,5\ \text{ns}}{6} \approx 8,58\ \te
 
 ## Imagen del osciloscopio digital:
 
-<img src="hhttps://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/3%20diodos%201metro.png" width="700">
+ <img src="https://github.com/Andy2335/Py01_DisLog_EmisorReceptorHamming/blob/main/doc/imagenes/3%20diodos%201metro.png" width="700">
 
 ## Conclusión
 El uso de un cable largo de 1 m provocó una disminución en la frecuencia de oscilación y un ligero aumento en el retardo de propagación. Esto se debe a los efectos parásitos del cable, como la capacitancia e inductancia, que afectan el comportamiento del circuito.
